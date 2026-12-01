@@ -27,17 +27,9 @@ RAM libre=<MB> MB (<bytes> bytes); instalada=<MB> MB (<bytes> bytes); maxima=<MB
 - Los campos se separan con `"; "` (punto y coma seguido de un espacio).
 - Ejemplo:
 
-```
-RAM libre=26 MB (27580200 bytes); instalada=30 MB (31457280 bytes); maxima=4096 MB (4294967296 bytes)
-```
-
 ### Formato exacto de `TIME`
 
 Fecha y hora ISO-8601 con offset de la zona horaria local, por ejemplo:
-
-```
-2026-11-17T09:43:30.651773+01:00
-```
 
 El número de decimales de segundo puede variar según el instante.
 
